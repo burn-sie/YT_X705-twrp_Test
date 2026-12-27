@@ -5,25 +5,16 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Inherit from those products. Most specific first.
+# Lenovo Yoga Smart Tab (YT-X705F/L/X)
+
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
-$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 
-# Inherit some common Omni stuff.
 $(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, device/lenovo/YTX705/device.mk)
 
-# Inherit from YT_X705X device
-$(call inherit-product, device/lenovo/YT_X705X/device.mk)
-
-PRODUCT_DEVICE := YT_X705X
-PRODUCT_NAME := twrp_YT_X705X
+PRODUCT_DEVICE := YTX705
+PRODUCT_NAME := twrp_YTX705
 PRODUCT_BRAND := Lenovo
-PRODUCT_MODEL := Lenovo YT_X705X
-PRODUCT_MANUFACTURER := lenovo
-
-PRODUCT_GMS_CLIENTID_BASE := android-lenovo-rev2
-
-PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="YT_X705X-user 10 QKQ1.191224.003 X705X_S001137_220802_ROW release-keys"
-
-BUILD_FINGERPRINT := Lenovo/YT_X705X/YT_X705X:10/QKQ1.191224.003/X705X_S001137_220802_ROW:user/release-keys
+PRODUCT_MODEL := Lenovo YT-X705F
+PRODUCT_MANUFACTURER := LENOVO
