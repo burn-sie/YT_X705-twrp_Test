@@ -1,5 +1,9 @@
 # Android device tree for Lenovo Lenovo YT-X705X (YT-X705X)
 
+THIS MAY OR MAY NOT BRICK YOU DEVICE.
+USE AT OWN RISK.
+NOT RESPONSIBLE FOR BRICKED DEVICES.
+
 This Repository used AI to bring this tablet back to life.
 
 Build Complete. TWRP for Android 10 Boots and is Feature complete as far as i can tell.
